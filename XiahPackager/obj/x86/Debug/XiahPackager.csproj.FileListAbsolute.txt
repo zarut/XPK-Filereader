@@ -1,0 +1,11 @@
+c:\users\omistaja\documents\visual studio 2010\Projects\XiahPackageLibrary\XiahPackager\bin\Debug\XiahPackager.exe
+c:\users\omistaja\documents\visual studio 2010\Projects\XiahPackageLibrary\XiahPackager\bin\Debug\XiahPackager.pdb
+c:\users\omistaja\documents\visual studio 2010\Projects\XiahPackageLibrary\XiahPackager\bin\Debug\XiahPackageLibrary.dll
+c:\users\omistaja\documents\visual studio 2010\Projects\XiahPackageLibrary\XiahPackager\bin\Debug\XiahPackageLibrary.pdb
+c:\users\omistaja\documents\visual studio 2010\Projects\XiahPackageLibrary\XiahPackager\obj\x86\Debug\ResolveAssemblyReference.cache
+c:\users\omistaja\documents\visual studio 2010\Projects\XiahPackageLibrary\XiahPackager\obj\x86\Debug\XiahPackager.Properties.Resources.resources
+c:\users\omistaja\documents\visual studio 2010\Projects\XiahPackageLibrary\XiahPackager\obj\x86\Debug\GenerateResource.read.1.tlog
+c:\users\omistaja\documents\visual studio 2010\Projects\XiahPackageLibrary\XiahPackager\obj\x86\Debug\GenerateResource.write.1.tlog
+c:\users\omistaja\documents\visual studio 2010\Projects\XiahPackageLibrary\XiahPackager\obj\x86\Debug\XiahPackager.exe
+c:\users\omistaja\documents\visual studio 2010\Projects\XiahPackageLibrary\XiahPackager\obj\x86\Debug\XiahPackager.pdb
+c:\users\omistaja\documents\visual studio 2010\Projects\XiahPackageLibrary\XiahPackager\obj\x86\Debug\XiahPackager.Form1.resources

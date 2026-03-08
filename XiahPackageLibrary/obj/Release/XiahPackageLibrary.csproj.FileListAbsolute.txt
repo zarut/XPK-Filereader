@@ -1,0 +1,5 @@
+C:\Users\Omistaja\Documents\Visual Studio 2010\Projects\XiahPackageLibrary\XiahPackageLibrary\bin\Release\XiahPackageLibrary.dll
+C:\Users\Omistaja\Documents\Visual Studio 2010\Projects\XiahPackageLibrary\XiahPackageLibrary\bin\Release\XiahPackageLibrary.pdb
+C:\Users\Omistaja\Documents\Visual Studio 2010\Projects\XiahPackageLibrary\XiahPackageLibrary\obj\Release\ResolveAssemblyReference.cache
+C:\Users\Omistaja\Documents\Visual Studio 2010\Projects\XiahPackageLibrary\XiahPackageLibrary\obj\Release\XiahPackageLibrary.dll
+C:\Users\Omistaja\Documents\Visual Studio 2010\Projects\XiahPackageLibrary\XiahPackageLibrary\obj\Release\XiahPackageLibrary.pdb

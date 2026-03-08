@@ -1,0 +1,11 @@
+C:\Users\Omistaja\Documents\Visual Studio 2010\Projects\XiahPackageLibrary\XiahPackager\bin\Release\XiahPackager.exe
+C:\Users\Omistaja\Documents\Visual Studio 2010\Projects\XiahPackageLibrary\XiahPackager\bin\Release\XiahPackager.pdb
+C:\Users\Omistaja\Documents\Visual Studio 2010\Projects\XiahPackageLibrary\XiahPackager\bin\Release\XiahPackageLibrary.dll
+C:\Users\Omistaja\Documents\Visual Studio 2010\Projects\XiahPackageLibrary\XiahPackager\bin\Release\XiahPackageLibrary.pdb
+C:\Users\Omistaja\Documents\Visual Studio 2010\Projects\XiahPackageLibrary\XiahPackager\obj\x86\Release\ResolveAssemblyReference.cache
+C:\Users\Omistaja\Documents\Visual Studio 2010\Projects\XiahPackageLibrary\XiahPackager\obj\x86\Release\XiahPackager.Form1.resources
+C:\Users\Omistaja\Documents\Visual Studio 2010\Projects\XiahPackageLibrary\XiahPackager\obj\x86\Release\XiahPackager.Properties.Resources.resources
+C:\Users\Omistaja\Documents\Visual Studio 2010\Projects\XiahPackageLibrary\XiahPackager\obj\x86\Release\GenerateResource.read.1.tlog
+C:\Users\Omistaja\Documents\Visual Studio 2010\Projects\XiahPackageLibrary\XiahPackager\obj\x86\Release\GenerateResource.write.1.tlog
+C:\Users\Omistaja\Documents\Visual Studio 2010\Projects\XiahPackageLibrary\XiahPackager\obj\x86\Release\XiahPackager.exe
+C:\Users\Omistaja\Documents\Visual Studio 2010\Projects\XiahPackageLibrary\XiahPackager\obj\x86\Release\XiahPackager.pdb
